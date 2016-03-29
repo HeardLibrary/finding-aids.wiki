@@ -2,7 +2,7 @@
 
 #### EAD3
 * [Library of Congress EAD3 Namespace](http://ead3.archivists.org/schema/)
-* SAA Github [EAD3 source code](https://github.com/SAA-SDT/EAD3/releases/tag/v1.0.0)
+* [EAD3 source code](https://github.com/SAA-SDT/EAD3/releases/tag/v1.0.0) (SAA Github site)
 * [EADiva (EAD3 Tag Library)](http://ead3.eadiva.com/elements/)
 * [ISO 8601 time and date formats](https://www.w3.org/TR/NOTE-datetime)
 
